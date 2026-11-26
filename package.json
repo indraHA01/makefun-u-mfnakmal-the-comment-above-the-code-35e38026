@@ -1,0 +1,1 @@
+{"description":"The Comment Above the Code — a make.fun entry: one funny, painfully honest line above fragile production code.","engines":{"node":">=22.18"},"license":"MIT","name":"makefun-u-mfnakmal-the-comment-above-the-code-35e38026","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
